@@ -162,6 +162,7 @@ describe('DevFolio Complete Endpoint, Route & Data QA Suite', () => {
     assert.deepEqual([...wasmBuf.subarray(0, 4)], [0x00, 0x61, 0x73, 0x6d]);
 
     const assets = [
+      '/assets/20261204185821_6790f2c7.glb',
       '/assets/scene.splinecode',
       '/assets/vendor/spline-viewer.js',
       '/assets/vendor/draco/draco_wasm_wrapper.js',

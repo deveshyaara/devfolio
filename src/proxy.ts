@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
 
 const STATIC_ASSET_PATTERN =
-  /\.(?:pdf|svg|png|jpe?g|webp|gif|ico|wasm|js|css|woff2?|splinecode|txt|xml)$/i;
+  /\.(?:pdf|svg|png|jpe?g|webp|gif|ico|wasm|js|css|woff2?|splinecode|glb|txt|xml)$/i;
 
 /**
  * Next.js 16 Proxy — enforces clean RFC-compliant HTTP method handling on

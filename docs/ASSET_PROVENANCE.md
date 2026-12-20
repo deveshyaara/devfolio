@@ -17,7 +17,8 @@ Per the implementation mandate:
 
 | Local Path | Source in Reference Repo | Size | License / Provenance | Notes |
 |---|---|---|---|---|
-| `public/assets/scene.splinecode` | `ysuriadesign/assets/scene.splinecode` | 7.64 MB | Reference 3D scene asset (see `knarayanareddy/WebsitedesignandPrompts` `LICENSE` — code MIT; 3D media provenance documented here for review before commercial redistribution) | Original neoclassical marble philosopher sculpture wearing silver headphones with iPhone & MacBook Pro; explicitly requested for 1:1 3D hero fidelity. |
+| `public/assets/20261204185821_6790f2c7.glb` | User-supplied 3D `.glb` sculpture | 65.3 MB | Devesh Tiwari supplied asset | Active hero 3D model rendered via Three.js `GLTFLoader` in `src/components/spline-scene.tsx`. |
+| `public/assets/scene.splinecode` | `ysuriadesign/assets/scene.splinecode` | 7.64 MB | Reference 3D scene asset (see `knarayanareddy/WebsitedesignandPrompts` `LICENSE` — code MIT; 3D media provenance documented here for review before commercial redistribution) | Legacy Spline scene file retained on disk (superseded by `.glb` model). |
 | `public/assets/vendor/spline-viewer.js` | `ysuriadesign/assets/vendor/spline-viewer.js` | Local bundle | `@splinetool/viewer` Web Component runtime | Patched Draco decoder path from `./assets/vendor/draco/` to `/assets/vendor/draco/` for Next.js root-relative resolution. |
 | `public/assets/vendor/draco/draco_decoder.wasm` | `ysuriadesign/assets/vendor/draco/draco_decoder.wasm` | Local WASM | Apache 2.0 (Google Draco) | Offline WebAssembly geometry decompression; zero external CDN dependency. |
 | `public/assets/vendor/draco/draco_wasm_wrapper.js` | `ysuriadesign/assets/vendor/draco/draco_wasm_wrapper.js` | Local JS | Apache 2.0 (Google Draco) | JS loader wrapper for Draco WASM decoder. |
